@@ -3,7 +3,7 @@
   <img alt="Send a link. Clients book themselves." src="https://raw.githubusercontent.com/clientica/.github/main/profile/clientica-light.gif" width="100%">
 </picture>
 
-### Online booking for beauty professionals who work alone
+### Why it exists
 
 A salon has someone at the front desk. A lash artist or a barber who works alone has both hands busy and a phone asking "anything free on Friday?" Clientica does the front desk's job. It is in development, and the source code is private.
 
